@@ -1,0 +1,11 @@
+{
+  "name": "research-skills-steroid",
+  "version": "1.0.0",
+  "description": "Learn anything deeply and cite it honestly: ten skills for sources, synthesis, study plans and fact-checking.",
+  "author": {
+    "name": "M1000coder"
+  },
+  "skills": "./skills/",
+  "agents": "./.claude/agents/",
+  "commands": "./.claude/commands/"
+}
